@@ -1,2 +1,4 @@
-# schroeder-counseling
-Official repository for Schroeder Counseling - Nationwide counseling and evaluation services
+# Schroeder Counseling
+Counseling & Evaluation Services Nationwide
+
+Visit our website: [https://schroedercounseling.com](https://schroedercounseling.com)
